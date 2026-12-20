@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<addon id="skin.lion.material" version="1.2.9" name="Lion Material" provider-name="Lion777">
+  <requires>
+    <import addon="xbmc.gui" version="5.18.0"/>
+    <import addon="script.skinshortcuts" version="3.0.0" optional="true"/>
+    <import addon="script.xbmcbackup" version="1.7.0" optional="true"/>
+    <import addon="visualization.goom" optional="true"/>
+  </requires>
+  <extension point="xbmc.gui.skin" debugging="false">
+    <res width="1920" height="1080" aspect="16:9" default="true" folder="xml"/>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Lion Material for Kodi 22</summary>
+    <description lang="en_GB">A remote-first skin with editable home tiles, an anchored file list and a compact player. Install Skin Shortcuts 3 for menu editing.</description>
+    <platform>all</platform>
+    <license>GPL-2.0-only, CC BY-SA 4.0 and bundled font licenses</license>
+    <assets>
+      <icon>resources/icon.png</icon>
+    </assets>
+  </extension>
+</addon>
